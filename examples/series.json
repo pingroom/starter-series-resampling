@@ -1,0 +1,49 @@
+{
+  "seriesId": "sample-one",
+  "title": "Bench trace",
+  "context": "Use the documented reconstruction policy.",
+  "timeUnit": "ms",
+  "valueUnit": "units",
+  "samples": [
+    {
+      "time": 0,
+      "value": 0
+    },
+    {
+      "time": 3,
+      "value": 10
+    },
+    {
+      "time": 9,
+      "value": -2
+    }
+  ],
+  "grid": {
+    "start": -1,
+    "step": 1,
+    "count": 12
+  },
+  "profiles": [
+    {
+      "id": "linear",
+      "label": "Linear",
+      "reference": "Bench rule L",
+      "method": "linear",
+      "maxGap": 6
+    },
+    {
+      "id": "hold",
+      "label": "Hold",
+      "reference": "Bench rule H",
+      "method": "hold",
+      "maxGap": 3
+    },
+    {
+      "id": "exact",
+      "label": "Exact only",
+      "reference": "Bench rule E",
+      "method": "linear",
+      "maxGap": 0
+    }
+  ]
+}
